@@ -12,10 +12,10 @@
     {
       "identity" : "savannakit",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/IvanMathy/savannakit",
+      "location" : "https://github.com/rsniezynski/savannakit",
       "state" : {
         "branch" : "main",
-        "revision" : "bb51ee074152a7361e7085d10723f699c79fe673"
+        "revision" : "3cd2ad9a4c72cbe72e28553b86736b49323e3af5"
       }
     }
   ],

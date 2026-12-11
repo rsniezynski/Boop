@@ -910,7 +910,7 @@
 /* Begin XCRemoteSwiftPackageReference section */
 		2C8BE17F249EBADC00099B73 /* XCRemoteSwiftPackageReference "savannakit" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/IvanMathy/savannakit";
+			repositoryURL = "https://github.com/rsniezynski/savannakit";
 			requirement = {
 				branch = main;
 				kind = branch;
